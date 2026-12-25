@@ -1,5 +1,7 @@
 # Lumina · 流光
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 一款 **iOS 26 原生**的情绪日记 + 每日焦点 App，全程基于 Apple 官方 **Liquid Glass（液态玻璃）** 设计语言打造。
 **无需 Mac**，整套「源码 → 云端编译 IPA → 手机侧载安装」流程都跑在 GitHub Actions 上。
 
